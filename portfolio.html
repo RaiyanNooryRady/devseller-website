@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Devseller</title>
+  <meta name="description" content="9 real-world projects — from German pest control sites to Slovenian eCommerce to Next.js SaaS platforms."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════════ -->
+<nav class="ds-nav ds-nav--scrolled" id="dsNav">
+  <div class="ds-nav__inner">
+    <a href="index.html" class="ds-nav__logo">
+      <img src="logo.png" alt="Devseller" class="ds-nav__logo-img" onerror="this.style.display='none'"/>
+      <span class="ds-nav__logo-text">Devseller</span>
+    </a>
+    <ul class="ds-nav__links">
+      <li><a href="index.html"     class="ds-nav__link">Home</a></li>
+      <li><a href="about.html"     class="ds-nav__link">About</a></li>
+      <li><a href="portfolio.html" class="ds-nav__link ds-active">Portfolio</a></li>
+      <li><a href="contact.html"   class="ds-nav__link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="ds-btn ds-btn--primary ds-btn--sm ds-nav__cta">Get a Free Quote</a>
+    <button class="ds-nav__toggle" id="dsNavToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="ds-nav__mobile" id="dsMobileNav">
+  <button class="ds-nav__mobile-close" id="dsMobileClose">✕</button>
+  <a href="index.html"     class="ds-nav__link">Home</a>
+  <a href="about.html"     class="ds-nav__link">About</a>
+  <a href="portfolio.html" class="ds-nav__link ds-active">Portfolio</a>
+  <a href="contact.html"   class="ds-nav__link">Contact</a>
+  <a href="contact.html" class="ds-btn ds-btn--primary" style="margin-top:18px">Get a Free Quote</a>
+</div>
+
+<!-- ═══ PAGE HERO ══════════════════════════════════════════════ -->
+<section class="ds-page-hero">
+  <div class="ds-hero__blob ds-hero__blob--1"></div>
+  <div class="ds-hero__blob ds-hero__blob--2"></div>
+  <div class="ds-container">
+    <div class="ds-page-hero__inner">
+      <div class="ds-breadcrumb">
+        <a href="index.html">Home</a><span class="ds-breadcrumb__sep">›</span><span>Portfolio</span>
+      </div>
+      <div class="ds-badge" style="background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3);color:#fff">Our Work</div>
+      <h1 class="ds-page-hero__title"><span style="background:linear-gradient(135deg,#FCD34D,#FB923C);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">9 Projects.</span><br/>Real Results.</h1>
+      <p class="ds-page-hero__desc">WordPress to Next.js, Bangladesh to Europe — every project is a story of problems solved and goals exceeded.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PORTFOLIO GRID ══════════════════════════════════════════ -->
+<section class="ds-section ds-bg-light">
+  <div class="ds-container">
+
+    <!-- Filters -->
+    <div class="ds-portfolio__filters ds-reveal">
+      <button class="ds-filter-btn ds-active" data-filter="all">All Projects</button>
+      <button class="ds-filter-btn" data-filter="wordpress">WordPress</button>
+      <button class="ds-filter-btn" data-filter="nextjs">Next.js / React</button>
+      <button class="ds-filter-btn" data-filter="ecommerce">eCommerce</button>
+      <button class="ds-filter-btn" data-filter="healthcare">Healthcare</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="ds-portfolio__grid" id="dsGrid">
+
+      <!-- 1 Safe Home -->
+      <div class="ds-project-card ds-reveal" data-cat="wordpress" style="transition-delay:.04s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#EEF2FF,#E0E7FF)">
+          <div class="ds-project-card__thumb-placeholder">🏠</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=safehome" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Germany</div>
+          <h3 class="ds-project-card__title">Safe Home</h3>
+          <p class="ds-project-card__desc">Pest control business site for a German client, locally SEO-optimised and conversion focused.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=safehome" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://schaedlings-held.de" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">schaedlings-held.de ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 Natrevmd -->
+      <div class="ds-project-card ds-reveal" data-cat="healthcare" style="transition-delay:.08s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#F0FDF4,#DCFCE7)">
+          <div class="ds-project-card__thumb-placeholder">🏥</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=natrevmd" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Healthcare · USA</div>
+          <h3 class="ds-project-card__title">Natrevmd</h3>
+          <p class="ds-project-card__desc">Medical billing website crafted for clarity, trust, and conversion for a US healthcare company.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=natrevmd" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://natrevmd.com" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">natrevmd.com ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Bellevie -->
+      <div class="ds-project-card ds-reveal" data-cat="healthcare" style="transition-delay:.12s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#FFF0F6,#FCE7F3)">
+          <div class="ds-project-card__thumb-placeholder">💙</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=bellevie" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Home Care · USA</div>
+          <h3 class="ds-project-card__title">Bellevie HHC</h3>
+          <p class="ds-project-card__desc">Home health care website focused on warmth and trust, driving family enquiries into care bookings.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=bellevie" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://bellevieinhomecare.com" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">bellevieinhomecare.com ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Tilewala -->
+      <div class="ds-project-card ds-reveal" data-cat="wordpress" style="transition-delay:.04s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#FFF7ED,#FED7AA)">
+          <div class="ds-project-card__thumb-placeholder">🏗️</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=tilewala" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Bangladesh</div>
+          <h3 class="ds-project-card__title">Tilewala BD</h3>
+          <p class="ds-project-card__desc">Modern business site for a tiles and roofing company, performance-optimised for local mobile users.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=tilewala" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://tilewalabd.com" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">tilewalabd.com ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Tubeforces -->
+      <div class="ds-project-card ds-reveal" data-cat="nextjs" style="transition-delay:.08s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#FEF3C7,#FDE68A)">
+          <div class="ds-project-card__thumb-placeholder">▶️</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=tubeforces" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">Next.js · SaaS Platform</div>
+          <h3 class="ds-project-card__title">Tubeforces</h3>
+          <p class="ds-project-card__desc">YouTube growth SaaS platform — high-performance Next.js architecture with analytics dashboard.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=tubeforces" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://tubeforces.com" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">tubeforces.com ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Silverstone -->
+      <div class="ds-project-card ds-reveal" data-cat="ecommerce" style="transition-delay:.12s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#D1FAE5,#A7F3D0)">
+          <div class="ds-project-card__thumb-placeholder">🏭</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=silverstone" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">eCommerce · Slovenia</div>
+          <h3 class="ds-project-card__title">Silverstone</h3>
+          <p class="ds-project-card__desc">Full eCommerce for a warehouse equipment supplier — multi-payment, multi-category, mobile-ready.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=silverstone" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://silverstone.si" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">silverstone.si ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 ABH -->
+      <div class="ds-project-card ds-reveal" data-cat="wordpress" style="transition-delay:.04s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#EDE9FE,#DDD6FE)">
+          <div class="ds-project-card__thumb-placeholder">🐛</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=abh" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Frankfurt, Germany</div>
+          <h3 class="ds-project-card__title">ABH Schädlingsbekämpfung</h3>
+          <p class="ds-project-card__desc">German-language pest control site for a Frankfurt company — local SEO-dominant and conversion-optimised.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=abh" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://abh-schaedlingsbekaempfung.de" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">abh-schaedlings… ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 Bettwanzenprofi -->
+      <div class="ds-project-card ds-reveal" data-cat="wordpress" style="transition-delay:.08s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#CFFAFE,#A5F3FC)">
+          <div class="ds-project-card__thumb-placeholder">🪲</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=bettwanzenprofi" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Germany</div>
+          <h3 class="ds-project-card__title">Bettwanzenprofi</h3>
+          <p class="ds-project-card__desc">Bed bug removal specialist site — built for urgency, trust, and immediate conversion on mobile.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=bettwanzenprofi" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://bettwanzenprofi.de" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">bettwanzenprofi.de ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 Amesbrook -->
+      <div class="ds-project-card ds-reveal" data-cat="wordpress" style="transition-delay:.12s">
+        <div class="ds-project-card__thumb" style="background:linear-gradient(135deg,#ECFDF5,#D1FAE5)">
+          <div class="ds-project-card__thumb-placeholder">⛺</div>
+          <div class="ds-project-card__overlay"></div>
+          <a href="project-single.html?project=amesbrook" class="ds-btn ds-btn--white ds-btn--sm ds-project-card__visit">View Project ↗</a>
+        </div>
+        <div class="ds-project-card__body">
+          <div class="ds-project-card__cat">WordPress · Hospitality · USA</div>
+          <h3 class="ds-project-card__title">Amesbrook</h3>
+          <p class="ds-project-card__desc">Campground website with booking — visually immersive design that sells the outdoor experience.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+            <a href="project-single.html?project=amesbrook" class="ds-btn ds-btn--ghost ds-btn--sm">Case Study</a>
+            <a href="https://amesbrook.com" target="_blank" style="font-size:13px;font-weight:600;color:var(--ds-blue-500)">amesbrook.com ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /grid -->
+  </div>
+</section>
+
+<!-- ═══ CTA ════════════════════════════════════════════════════ -->
+<section class="ds-section ds-bg-white">
+  <div class="ds-container">
+    <div class="ds-cta__inner ds-reveal">
+      <h2 class="ds-cta__title">Your Project Could Be Next</h2>
+      <p class="ds-cta__desc">Join a growing list of businesses that trusted Devseller to bring their digital vision to life.</p>
+      <div class="ds-cta__actions">
+        <a href="contact.html" class="ds-btn ds-btn--white ds-btn--lg">Start Your Project Today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═════════════════════════════════════════════════ -->
+<footer class="ds-footer">
+  <div class="ds-container">
+    <div class="ds-footer__grid">
+      <div>
+        <div class="ds-footer__logo">
+          <img src="logo.png" alt="Devseller" class="ds-footer__logo-img" onerror="this.style.display='none'"/>
+          <span class="ds-footer__logo-text">Devseller</span>
+        </div>
+        <p class="ds-footer__tagline">AI Powered Web, App &amp; Digital Solutions to Accelerate Your Growth.</p>
+        <div class="ds-footer__social">
+          <a href="#" class="ds-footer__social-link">f</a><a href="#" class="ds-footer__social-link">in</a>
+          <a href="#" class="ds-footer__social-link">▶</a><a href="#" class="ds-footer__social-link">𝕏</a>
+        </div>
+      </div>
+      <div>
+        <div class="ds-footer__col-title">Pages</div>
+        <ul class="ds-footer__links">
+          <li><a href="index.html"     class="ds-footer__link">Home</a></li>
+          <li><a href="about.html"     class="ds-footer__link">About</a></li>
+          <li><a href="portfolio.html" class="ds-footer__link">Portfolio</a></li>
+          <li><a href="contact.html"   class="ds-footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ds-footer__col-title">Services</div>
+        <ul class="ds-footer__links">
+          <li><a href="contact.html" class="ds-footer__link">Web Development</a></li>
+          <li><a href="contact.html" class="ds-footer__link">Mobile Apps</a></li>
+          <li><a href="contact.html" class="ds-footer__link">AI Integration</a></li>
+          <li><a href="contact.html" class="ds-footer__link">eCommerce</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ds-footer__col-title">Contact</div>
+        <div class="ds-footer__contact-item">📍 <span>Sylhet, Bangladesh</span></div>
+        <div class="ds-footer__contact-item">✉️ <a href="mailto:devsellerbd@gmail.com">devsellerbd@gmail.com</a></div>
+        <div class="ds-footer__contact-item">📞 <span>+880 1814 117249</span></div>
+      </div>
+    </div>
+    <div class="ds-footer__bottom">
+      <span>© 2025 Devseller. All rights reserved.</span>
+      <div class="ds-footer__bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('dsNav');
+window.addEventListener('scroll',()=>nav.classList.toggle('ds-nav--scrolled',window.scrollY>40));
+document.getElementById('dsNavToggle').addEventListener('click',()=>document.getElementById('dsMobileNav').classList.add('ds-open'));
+document.getElementById('dsMobileClose').addEventListener('click',()=>document.getElementById('dsMobileNav').classList.remove('ds-open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('ds-visible')}),{threshold:.1});
+document.querySelectorAll('.ds-reveal,.ds-reveal-left,.ds-reveal-right').forEach(el=>io.observe(el));
+
+// Filter
+document.querySelectorAll('.ds-filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.ds-filter-btn').forEach(b=>b.classList.remove('ds-active'));
+    btn.classList.add('ds-active');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('#dsGrid .ds-project-card').forEach(c=>{
+      const show=f==='all'||c.dataset.cat===f;
+      c.style.display=show?'':'none';
+      if(show){c.style.opacity='0';requestAnimationFrame(()=>{c.style.transition='opacity .4s ease';c.style.opacity='1'});}
+    });
+  });
+});
+</script>
+</body>
+</html>
